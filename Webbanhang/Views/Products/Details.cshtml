@@ -1,0 +1,79 @@
+﻿@model Webbanhang.Models.Product
+
+@{
+    ViewData["Title"] = "Chi tiết sản phẩm";
+}
+
+<h2>Chi tiết sản phẩm</h2>
+
+<hr />
+<div class="row">
+    <div class="col-md-6">
+        @if (!string.IsNullOrEmpty(Model.MainImage))
+        {
+            <img src="@(Url.Content(Model.MainImage))" class="img-fluid rounded shadow mb-3" alt="@Model.Name" />
+        }
+        else
+        {
+            <img src="@(Url.Content("~/images/no-image.png"))" class="img-fluid rounded shadow mb-3" alt="no-image" />
+        }
+    </div>
+
+    <div class="col-md-6">
+        <h3>@Model.Name</h3>
+
+        <div class="mb-2">
+            <span class="text-danger fw-bold">@Model.Price.ToString("N0") đ</span>
+            @if (Model.OldPrice.HasValue)
+            {
+                <small class="text-muted ms-2"><del>@Model.OldPrice.Value.ToString("N0") đ</del></small>
+            }
+        </div>
+
+        <p class="text-muted">Tồn kho: <strong>@Model.Stock</strong></p>
+
+        <p>@(string.IsNullOrEmpty(Model.Description) ? "Chưa có mô tả." : Model.Description)</p>
+
+        <!-- Form thêm vào giỏ -->
+        <form asp-controller="Cart" asp-action="AddToCart" method="get" class="d-flex gap-2 align-items-center mb-3">
+            <input type="hidden" name="id" value="@Model.Id" />
+            <input type="number" name="qty" value="1" min="1" max="@Model.Stock" class="form-control" style="width:90px;" />
+            <button class="btn btn-success">Thêm vào giỏ</button>
+        </form>
+
+        <hr />
+
+        <dl class="row">
+            @* Nếu Model.IsActive hoặc Model.CreatedAt không tồn tại, xóa/ghi chú dòng này *@
+            @if (Model.GetType().GetProperty("IsActive") != null)
+            {
+                <dt class="col-sm-3">Trạng thái</dt>
+                <dd class="col-sm-9">
+                    @((bool)Model.GetType().GetProperty("IsActive").GetValue(Model) ? "Hiển thị" : "Ẩn")
+                </dd>
+            }
+
+            @if (Model.GetType().GetProperty("CreatedAt") != null)
+            {
+                <dt class="col-sm-3">Ngày tạo</dt>
+                <dd class="col-sm-9">
+                    @{
+                        var createdProp = Model.GetType().GetProperty("CreatedAt").GetValue(Model);
+                        if (createdProp != null)
+                        {
+                            <text>@(((DateTime)createdProp).ToString("dd/MM/yyyy"))</text>
+                        }
+                    }
+                </dd>
+            }
+
+            <dt class="col-sm-3">Thương hiệu</dt>
+            <dd class="col-sm-9">@Model.Brand?.Name</dd>
+
+            <dt class="col-sm-3">Danh mục</dt>
+            <dd class="col-sm-9">@Model.Category?.Name</dd>
+        </dl>
+
+        <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+    </div>
+</div>

@@ -1,0 +1,31 @@
+﻿@model IEnumerable<Webbanhang.Models.Product>
+
+@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<div class="mb-4">
+    <img src="~/images/banner.jpg" class="img-fluid rounded shadow" alt="Banner" />
+</div>
+
+<h2 class="mb-3">Sản phẩm mới nhất</h2>
+<div class="row">
+    @foreach (var p in Model)
+    {
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 shadow-sm">
+                <img src="@p.MainImage" class="card-img-top" alt="@p.Name" />
+                <div class="card-body">
+                    <h5 class="card-title">@p.Name</h5>
+                    <p class="card-text text-danger fw-bold">@p.Price.ToString("N0") ₫</p>
+                    <a asp-controller="Products" asp-action="Details" asp-route-id="@p.Id"
+                       class="btn btn-sm btn-success">Xem chi tiết</a>
+                    <a asp-controller="Cart" asp-action="Add" asp-route-id="@p.Id"
+                       class="btn btn-sm btn-outline-primary">Thêm vào giỏ</a>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+

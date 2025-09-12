@@ -1,0 +1,82 @@
+﻿@{
+    Layout = null;
+    var title = ViewData["Title"] ?? "Web Bán Hàng";
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@title - Web Bán Hàng</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/Webbanhang.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand fw-bold d-flex align-items-center" asp-controller="Home" asp-action="Index">
+                    <img src="~/images/logo.png" alt="Logo" style="height:32px;" class="me-2" />
+                    Web Bán Hàng
+                </a>
+
+                <!-- Nút mobile -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menu -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="Index">Trang chủ</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Products" asp-action="Index">Sản phẩm</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Categories" asp-action="Index">Danh mục</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Brands" asp-action="Index">Hãng</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Orders" asp-action="Index">Đơn hàng</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Cart" asp-action="Index">Giỏ hàng</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Users" asp-action="Index">Người dùng</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Reviews" asp-action="Index">Đánh giá</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="RepairRequests" asp-action="Index">Sửa chữa</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="Contact">Liên hệ</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="Privacy">Privacy</a></li>
+                    </ul>
+
+                    <!-- Search -->
+                    <form asp-controller="Products" asp-action="Index" method="get" class="d-flex me-3">
+                        <input class="form-control form-control-sm me-2" type="text" name="q" placeholder="Tìm sản phẩm..." />
+                        <button class="btn btn-sm btn-outline-light">Tìm</button>
+                    </form>
+
+                    <!-- Đăng nhập / Đăng ký -->
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link text-light" asp-controller="Users" asp-action="Login">Đăng nhập</a></li>
+                        <li class="nav-item"><a class="nav-link text-light" asp-controller="Users" asp-action="Register">Đăng ký</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+    </header>
+
+    <!-- Main -->
+    <main class="container mt-4">
+        @RenderBody()
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light text-center py-3 mt-4">
+        <div class="container">
+            <p class="mb-0">© @DateTime.Now.Year - Web Bán Hàng</p>
+            <small><a href="#" class="text-decoration-none text-light">Liên hệ</a> | <a href="#" class="text-decoration-none text-light">Chính sách</a></small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
+

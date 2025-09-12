@@ -1,0 +1,58 @@
+﻿@model Webbanhang.Models.Product
+
+@{
+    ViewData["Title"] = "Xóa sản phẩm";
+}
+
+<h2>Bạn có chắc muốn xóa sản phẩm này?</h2>
+<hr />
+<dl class="row">
+    <dt class="col-sm-2">Tên sản phẩm</dt>
+    <dd class="col-sm-10">@Model.Name</dd>
+
+    <dt class="col-sm-2">Slug</dt>
+    <dd class="col-sm-10">@Model.Slug</dd>
+
+    <dt class="col-sm-2">Mô tả</dt>
+    <dd class="col-sm-10">@Model.Description</dd>
+
+    <dt class="col-sm-2">Giá</dt>
+    <dd class="col-sm-10">@Model.Price.ToString("N0") đ</dd>
+
+    <dt class="col-sm-2">Giá cũ</dt>
+    <dd class="col-sm-10">@Model.OldPrice?.ToString("N0") đ</dd>
+
+    <dt class="col-sm-2">Tồn kho</dt>
+    <dd class="col-sm-10">@Model.Stock</dd>
+
+    <dt class="col-sm-2">Ảnh chính</dt>
+    <dd class="col-sm-10">
+        @if (!string.IsNullOrEmpty(Model.MainImage))
+        {
+            <img src="@Model.MainImage" alt="@Model.Name" width="150" />
+        }
+        else
+        {
+            <span>Chưa có ảnh</span>
+        }
+    </dd>
+
+    <dt class="col-sm-2">Trạng thái</dt>
+    <dd class="col-sm-10">@(Model.IsActive ? "Hiển thị" : "Ẩn")</dd>
+
+    <dt class="col-sm-2">Ngày tạo</dt>
+    <dd class="col-sm-10">@Model.CreatedAt?.ToString("dd/MM/yyyy")</dd>
+
+    <dt class="col-sm-2">Thương hiệu</dt>
+    <dd class="col-sm-10">@Model.Brand?.Name</dd>
+
+    <dt class="col-sm-2">Danh mục</dt>
+    <dd class="col-sm-10">@Model.Category?.Name</dd>
+</dl>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Xóa</button>
+    <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+</form>
+
