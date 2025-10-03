@@ -1,0 +1,15 @@
+﻿@model MobileCity.Models.Category
+
+@{
+    ViewData["Title"] = "Chi tiết danh mục";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>Chi tiết danh mục</h2>
+
+<div>
+    <p><strong>ID:</strong> @Model.Id</p>
+    <p><strong>Tên danh mục:</strong> @Model.Name</p>
+</div>
+
+<a asp-action="Index" class="btn btn-secondary">Quay lại</a>

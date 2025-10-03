@@ -1,0 +1,613 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\controllers\\brandscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\controllers\\brandscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\categories\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\categories\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\brands\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\brands\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\brands\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\brands\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\brands\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\brands\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\brands\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\brands\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\adminusers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\adminusers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\adminusers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\adminusers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\views\\shared\\_layoutlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\views\\shared\\_layoutlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\areas\\admin\\controllers\\adminuserscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:areas\\admin\\controllers\\adminuserscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\models\\mobilecitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:models\\mobilecitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|c:\\k23cntt3\\k23cnt3_leviettien_prj2\\leviettienk23cnt3-websitebanhang\\mobilecity\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{56BF990D-C7AC-43EA-83E3-AB891DC2FBCE}|MobileCity.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T15:12:09.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T15:13:29.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Categories\\Details.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\Details.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Categories\\Details.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T15:13:50.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T15:14:13.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BrandsController.cs",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Controllers\\BrandsController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\BrandsController.cs",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Controllers\\BrandsController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\BrandsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T16:09:26.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_LayoutAdmin.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ViewState": "AgIAAHgAAAAAAAAAAADwv4sAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T08:26:38.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:09:55.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Brands\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Brands\\Delete.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Brands\\Delete.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Brands\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T16:18:57.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Brands\\Details.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Brands\\Details.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Brands\\Details.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Brands\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T16:18:46.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Brands\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Brands\\Create.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Brands\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Brands\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T16:18:28.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Brands\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Brands\\Index.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Brands\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Brands\\Index.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T16:18:07.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Models\\Brand.cs",
+              "RelativeDocumentMoniker": "Models\\Brand.cs",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Models\\Brand.cs",
+              "RelativeToolTip": "Models\\Brand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:16:08.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Delete.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvxcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T15:43:14.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T15:42:41.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T15:42:23.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAiwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T15:41:23.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:36:33.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAmwIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:35:42.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T15:42:56.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T15:13:54.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T15:12:52.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\AdminUsers\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\AdminUsers\\Create.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\AdminUsers\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\AdminUsers\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T15:13:27.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\AdminUsers\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\AdminUsers\\Index.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\AdminUsers\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\AdminUsers\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T08:25:27.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwBkAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T08:51:12.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T09:01:22.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAIwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T07:43:54.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T08:44:59.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T08:13:28.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T08:37:44.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T14:33:06.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAADwvz0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T08:24:46.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_LayoutLogin.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Shared\\_LayoutLogin.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_LayoutLogin.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Views\\Shared\\_LayoutLogin.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_LayoutLogin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T08:27:29.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AdminUsersController.cs",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Controllers\\AdminUsersController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\AdminUsersController.cs",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Areas\\Admin\\Controllers\\AdminUsersController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\AdminUsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T08:13:32.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Contact.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T08:39:10.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T08:38:05.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "MobileCityDbContext.cs",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Models\\MobileCityDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\MobileCityDbContext.cs",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\Models\\MobileCityDbContext.cs",
+              "RelativeToolTip": "Models\\MobileCityDbContext.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T08:09:06.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\K23CNTT3\\K23CNT3_LeVietTien_prj2\\LeVietTienK23CNT3-Websitebanhang\\MobileCity\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-15T07:42:30.061Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

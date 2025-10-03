@@ -1,0 +1,15 @@
+﻿@model MobileCity.Models.Brand
+
+@{
+    ViewData["Title"] = "Chi tiết thương hiệu";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>Chi tiết thương hiệu</h2>
+
+<div>
+    <p><strong>ID:</strong> @Model.Id</p>
+    <p><strong>Tên thương hiệu:</strong> @Model.Name</p>
+</div>
+
+<a asp-action="Index" class="btn btn-secondary">Quay lại</a>
